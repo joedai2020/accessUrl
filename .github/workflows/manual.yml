@@ -12,4 +12,5 @@ jobs:
     steps:
       - name: Send request to Web App
         run: |
+              curl -s https://bookingbm-jp-d0b9ejbefsh9agea.japanwest-01.azurewebsites.net/login/
               curl -s https://bookingbm-dnbscacuavc7dhbb.eastasia-01.azurewebsites.net/login/
